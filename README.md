@@ -197,9 +197,23 @@ model = tf.keras.models.load_model(
 
 ## Contact
 
-Name	Affiliation	Email
-Sabbir Hossain Durjoy (corresponding author)	Health Informatics Research Lab (HIRL), Dept. of CSE, Daffodil International University, Bangladesh	hossain15-4724@diu.edu.bd
-Zadid Al Lisan	Daffodil International University, Bangladesh	lisan15-5426@diu.edu.bd
-Nusrat Farzana Choudhury	Daffodil International University, Bangladesh	choudhury35-990@diu.edu.bd
-Md Rakibul Islam	Mälardalen University, Sweden	md.rakibul.islam@mdu.se
-Md Alamgir Kabir	Daffodil International University, Bangladesh	kabir.cse@diu.edu.bd
+
+Sabbir Hossain Durjoy 
+Daffodil International University, Bangladesh
+📧 hossain15-4724@diu.edu.bd
+
+Zadid Al Lisan
+Daffodil International University, Bangladesh
+📧 lisan15-5426@diu.edu.bd
+
+Nusrat Farzana Choudhury
+Daffodil International University, Bangladesh
+📧 choudhury35-990@diu.edu.bd
+
+Md Rakibul Islam
+Mälardalen University, Sweden
+📧 md.rakibul.islam@mdu.se
+
+Md Alamgir Kabir
+Daffodil International University, Bangladesh
+📧 kabir.cse@diu.edu.bd
