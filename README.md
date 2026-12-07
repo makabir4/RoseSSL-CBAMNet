@@ -198,6 +198,6 @@ model = tf.keras.models.load_model(
 ## Contact
 
 **Sabbir Hossain Durjoy** , 
-Department of CSE
+Department of CSE ,
 Daffodil International University, Bangladesh
 📧hossain15-4724@diu.edu.bd
